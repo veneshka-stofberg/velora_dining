@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100e">
+  <meta name="description" id="siteDescription"
+    content="VELORA Dining — an extraordinary fine dining experience.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" id="ogTitle" content="VELORA Dining">
+  <meta property="og:description" id="ogDescription"
+    content="An extraordinary fine dining experience.">
+  <title>VELORA Dining | An Exceptional Dining Experience</title>
+
+  <link rel="icon" type="image/svg+xml"
+    href="assets/logo/favicon.svg" id="siteFavicon">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Locally hosted GSAP avoids external-script SRI warnings. -->
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-content">
+      <span class="loader-symbol">✦</span>
+      <span class="loader-logo" data-brand-name>VELORA</span>
+      <span class="loader-subtitle" data-brand-subtitle>DINING</span>
+      <div class="loader-progress"><span></span></div>
+      <p>THE ART OF UNFORGETTABLE DINING</p>
+    </div>
+  </div>
+
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="header">
+    <a href="#home" class="logo" id="headerLogo"
+      aria-label="Return to homepage">
+      <img class="custom-logo" id="headerLogoImage"
+        src="assets/logo/logo.svg" alt="" hidden>
+      <span class="text-logo">
+        <span class="brand-name" data-brand-name>VELORA</span>
+        <span class="brand-subtitle" data-brand-subtitle>DINING</span>
+      </span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">Our Story</a>
+      <a href="#menu" class="nav-link">The Menu</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <a href="#reservations" class="nav-book">
+      RESERVE A TABLE <span aria-hidden="true">↗</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+      type="button" aria-label="Open menu"
+      aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <nav class="mobile-nav" id="mobileNav"
+    aria-label="Mobile navigation" inert>
+    <span class="mobile-nav-label">DISCOVER OUR RESTAURANT</span>
+    <a href="#home">Home <span>01</span></a>
+    <a href="#about">Our Story <span>02</span></a>
+    <a href="#menu">The Menu <span>03</span></a>
+    <a href="#gallery">Gallery <span>04</span></a>
+    <a href="#reservations">Reservations <span>05</span></a>
+    <a href="#contact">Contact <span>06</span></a>
+    <p>AN EXPERIENCE BEYOND DINING</p>
+  </nav>
+
+  <main id="mainContent">
+    <section class="hero" id="home">
+      <div class="hero-image" id="heroImage"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-grain"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow">
+          <span class="eyebrow-line"></span>
+          <span id="heroEyebrow">
+            A CELEBRATION OF THE EXTRAORDINARY
+          </span>
+        </p>
+
+        <h1 class="hero-title">
+          <span class="hero-line">
+            <span id="heroLineOne">Where Every</span>
+          </span>
+          <span class="hero-line">
+            <span id="heroLineTwo"><em>Moment</em> Matters.</span>
+          </span>
+        </h1>
+
+        <p class="hero-description" id="heroDescription">
+          An intimate journey through exceptional flavours,
+          timeless elegance and the art of fine dining.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#reservations" class="btn btn-gold magnetic">
+            RESERVE YOUR EXPERIENCE
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a href="#menu" class="text-link">
+            EXPLORE THE MENU <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span id="heroLocation">EST. 2026 · JOHANNESBURG</span>
+        <a href="#about" class="scroll-indicator">
+          <span class="scroll-mouse" aria-hidden="true">
+            <span></span>
+          </span>
+          SCROLL TO DISCOVER
+        </a>
+        <span>AN EXPERIENCE TO REMEMBER</span>
+      </div>
+
+      <span class="hero-side-text">FINE DINING · REIMAGINED</span>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>THE ART OF DINING ✦ CRAFTED WITH PASSION ✦ TIMELESS ELEGANCE ✦ </span>
+        <span>THE ART OF DINING ✦ CRAFTED WITH PASSION ✦ TIMELESS ELEGANCE ✦ </span>
+      </div>
+    </div>
+
+    <section class="about section-pad" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="about-main-img image-zoom">
+            <img id="aboutMainImage"
+              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1100&q=85"
+              alt="Elegant restaurant table setting"
+              loading="lazy" decoding="async">
+          </div>
+
+          <div class="about-small-img image-zoom">
+            <img id="aboutSmallImage"
+              src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=85"
+              alt="Beautifully prepared dish"
+              loading="lazy" decoding="async">
+          </div>
+
+          <span class="about-vertical">THE DINING EXPERIENCE</span>
+
+          <div class="about-seal" aria-hidden="true">
+            <span>✦</span>
+            <small>EXCEPTIONAL<br>BY DESIGN</small>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="eyebrow">01 / OUR PHILOSOPHY</p>
+          <h2 id="philosophyTitle">
+            Dining Is Not Simply Eating. <em>It Is An Art.</em>
+          </h2>
+          <div class="gold-rule"></div>
+
+          <div id="philosophyParagraphs">
+            <p>Every detail is an invitation to savour the moment.</p>
+          </div>
+
+          <a href="#menu" class="underlined-link">
+            DISCOVER OUR CUISINE
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-bg" id="quoteBackground"></div>
+      <div class="container quote-content reveal">
+        <p class="eyebrow">THE DINING PROMISE</p>
+        <h2 id="quoteText">
+          Every plate tells a story. Every evening creates a
+          <em>memory.</em>
+        </h2>
+        <span class="quote-divider" aria-hidden="true">✦</span>
+        <p>THE ART OF UNFORGETTABLE DINING</p>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">02 / CULINARY EXCELLENCE</p>
+          <h2>Explore Our <em>Menu.</em></h2>
+          <p>
+            A carefully curated selection inspired by seasonal
+            ingredients, creative expression and exceptional taste.
+          </p>
+        </div>
+
+        <fieldset class="menu-tabs reveal">
+          <legend class="visually-hidden">Menu categories</legend>
+
+          <button type="button" class="menu-tab active"
+            data-category="starters" aria-pressed="true">
+            STARTERS
+          </button>
+
+          <button type="button" class="menu-tab"
+            data-category="mains" aria-pressed="false">
+            MAIN COURSES
+          </button>
+
+          <button type="button" class="menu-tab"
+            data-category="desserts" aria-pressed="false">
+            DESSERTS
+          </button>
+
+          <button type="button" class="menu-tab"
+            data-category="drinks" aria-pressed="false">
+            DRINKS
+          </button>
+        </fieldset>
+
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+
+        <div class="menu-footer reveal">
+          <p>Every dish is prepared with care and intention.</p>
+          <a href="#reservations" class="underlined-link">
+            RESERVE YOUR TABLE
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience-section">
+      <div class="experience-image" id="experienceImage"></div>
+      <div class="experience-shade"></div>
+
+      <div class="experience-content reveal">
+        <p class="eyebrow">BEYOND THE ORDINARY</p>
+        <h2 id="experienceTitle">
+          An Evening To <em>Remember.</em>
+        </h2>
+        <p id="experienceDescription">
+          Make your next evening unforgettable.
+        </p>
+        <a href="#reservations" class="btn btn-outline">
+          PLAN YOUR EVENING
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">03 / THROUGH OUR LENS</p>
+          <h2>A Glimpse Into <em>Our World.</em></h2>
+          <p>
+            Discover the details that make each visit extraordinary.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+
+        <p class="gallery-hint reveal">
+          SELECT AN IMAGE TO EXPLORE THE GALLERY
+        </p>
+      </div>
+    </section>
+
+    <dialog class="lightbox" id="lightbox"
+      aria-label="Restaurant photo gallery">
+
+      <div class="lightbox-top">
+        <span class="lightbox-brand" id="lightboxBrand">GALLERY</span>
+        <button type="button" class="lightbox-close"
+          id="lightboxClose" aria-label="Close gallery">
+          ✕
+        </button>
+      </div>
+
+      <button type="button"
+        class="lightbox-arrow lightbox-prev"
+        id="lightboxPrev" aria-label="Previous image">←</button>
+
+      <div class="lightbox-image-wrap">
+        <img id="lightboxImage" alt="">
+        <p id="lightboxCaption"></p>
+      </div>
+
+      <button type="button"
+        class="lightbox-arrow lightbox-next"
+        id="lightboxNext" aria-label="Next image">→</button>
+
+      <div class="lightbox-bottom">
+        <span id="lightboxCounter">01 / 05</span>
+        <span>THE DINING EXPERIENCE</span>
+      </div>
+    </dialog>
+
+    <section class="reservation-section section-pad"
+      id="reservations">
+      <div class="container reservation-inner reveal">
+        <div class="reservation-ornament" aria-hidden="true">✦</div>
+        <p class="eyebrow">04 / YOUR TABLE AWAITS</p>
+        <h2>Make It A Night<br><em>To Remember.</em></h2>
+
+        <p class="reservation-intro">
+          Exceptional evenings begin with a reservation.
+          Select your details and send your booking request.
+        </p>
+
+        <form id="bookingForm" class="booking-form">
+          <div class="form-field">
+            <label for="guestName">YOUR NAME</label>
+            <input id="guestName" type="text"
+              placeholder="Full name" required
+              maxlength="80" autocomplete="name">
+          </div>
+
+          <div class="form-field">
+            <label for="guestCount">NUMBER OF GUESTS</label>
+            <select id="guestCount" required></select>
+          </div>
+
+          <div class="form-field">
+            <label for="bookingDate">PREFERRED DATE</label>
+            <input id="bookingDate" type="date" required>
+          </div>
+
+          <div class="form-field">
+            <label for="bookingTime">PREFERRED TIME</label>
+            <select id="bookingTime" required></select>
+          </div>
+
+          <div class="form-field form-field-wide">
+            <label for="bookingNotes">
+              SPECIAL REQUESTS (OPTIONAL)
+            </label>
+            <textarea id="bookingNotes" rows="3"
+              maxlength="300"
+              placeholder="Special occasion, dietary requirements, or other requests"></textarea>
+          </div>
+
+          <button class="btn btn-gold booking-submit"
+            type="submit">
+            REQUEST RESERVATION
+            <span aria-hidden="true">↗</span>
+          </button>
+        </form>
+
+        <output class="booking-note" id="bookingNote">
+          This sends a WhatsApp enquiry. A reservation is only
+          confirmed once the restaurant responds.
+        </output>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <p class="eyebrow">05 / FIND US</p>
+          <h2>We Look Forward<br>To <em>Welcoming You.</em></h2>
+        </div>
+
+        <div class="contact-details reveal">
+          <div>
+            <span>LOCATION</span>
+            <p id="restaurantAddress">Johannesburg, South Africa</p>
+            <a id="mapsLink"
+              href="https://maps.google.com/?q=Johannesburg"
+              target="_blank" rel="noopener noreferrer">
+              GET DIRECTIONS ↗
+            </a>
+          </div>
+
+          <div>
+            <span>OPENING HOURS</span>
+            <p id="restaurantHours">
+              Tuesday – Sunday<br>17:00 – 22:00
+            </p>
+          </div>
+
+          <div>
+            <span>GET IN TOUCH</span>
+            <a id="phoneLink">Phone details coming soon</a>
+            <a id="emailLink">Email details coming soon</a>
+          </div>
+
+          <div class="contact-social" id="contactSocialWrap" hidden>
+            <span>FOLLOW OUR JOURNEY</span>
+            <div class="social-links" id="contactSocialLinks"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="footer-logo"
+          aria-label="Return to homepage">
+          <img class="custom-logo" id="footerLogoImage"
+            src="assets/logo/logo.svg" alt="" hidden>
+          <span class="text-logo">
+            <span class="brand-name" data-brand-name>VELORA</span>
+            <span class="brand-subtitle" data-brand-subtitle>DINING</span>
+          </span>
+        </a>
+
+        <div class="footer-center">
+          <p id="footerTagline">WHERE EVERY MOMENT MATTERS.</p>
+          <div class="footer-social" id="footerSocialLinks"></div>
+        </div>
+
+        <a href="#home" class="back-to-top">
+          BACK TO TOP ↑
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>
+          © <span id="year"></span>
+          <span id="copyrightName">VELORA DINING</span>.
+          ALL RIGHTS RESERVED.
+        </span>
+        <span id="studioCredit">
+          DEMO WEBSITE BY VELORA STUDIO
+        </span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
